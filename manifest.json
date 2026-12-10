@@ -1,0 +1,17 @@
+{
+  "name": "The Art & Science of Trading \u2014 Dalal Desk",
+  "short_name": "Dalal Lab",
+  "description": "90-chapter trading curriculum, 2,250 quizzes, Scenario Studio, Dalal Desk paper trading & AI Mentor.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "com.dalaldesk.tradinglab",
+  "appName": "Dalal Trading Lab",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
